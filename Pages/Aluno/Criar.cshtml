@@ -1,0 +1,16 @@
+@page
+@model EscolaSimplesBruno.Pages.Aluno.CriarModel
+
+<h2>Cadastrar Novo Aluno</h2>
+
+<form method="post">
+    <div>
+        <label>Nome:</label>
+        <input asp-for="Aluno.Nome" />
+    </div>
+    <div>
+        <label>Matrícula:</label>
+        <input asp-for="Aluno.Matricula" />
+    </div>
+    <button type="submit">Cadastrar</button>
+</form>
